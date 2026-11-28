@@ -4,7 +4,7 @@ class ImagePost(BasePost):
     """Класс поста с картинкой для блога"""
 
     def __init__(self, author, image):
-        print("TextPost.__init__()")
+        print("ImagePost.__init__()")
         super().__init__(author)
         self._image = image
         self._save()
