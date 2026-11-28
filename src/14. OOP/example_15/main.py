@@ -8,4 +8,3 @@ GH = Vector2D(1, 2, 3, 4)
 print("AB == CD:", AB == CD)
 print("AB == EF:", AB == EF)
 print("AB == GH:", AB == GH)
-

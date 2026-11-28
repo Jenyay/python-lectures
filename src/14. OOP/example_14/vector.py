@@ -1,17 +1,19 @@
 from math import hypot
 
+
 class Vector2D:
     """Класс вектора на плоскости"""
-    def __init__(self, x1, y1, x2, y2):
+
+    def __init__(self, x1: float, y1: float, x2: float, y2: float) -> None:
         self.p1 = (x1, y1)
         self.p2 = (x2, y2)
 
-    def __str__(self):
+    def __str__(self) -> str:
         return f"{self.p1} -> {self.p2}"
 
     @property
-    def coord(self):
+    def coord(self) -> tuple[float, float]:
         return (self.p2[0] - self.p1[0], self.p2[1] - self.p1[1])
 
-    def __abs__(self):
+    def __abs__(self) -> float:
         return hypot(*self.coord)
